@@ -20,7 +20,7 @@ jobs:
             expected_lib: libsocketify_linux_arm64.so
           - os: macos-latest
             expected_lib: libsocketify_darwin_arm64.so
-          - os: windows-2022
+          - os: windows-latest
             expected_lib: libsocketify_windows_amd64.dll
 
     steps:

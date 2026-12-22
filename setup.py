@@ -150,6 +150,7 @@ class build_ext(_build_ext):
             "iphlpapi.lib", "userenv.lib", "psapi.lib",
             "user32.lib", "shell32.lib", "dbghelp.lib",
             "ole32.lib", "uuid.lib", "ws2_32.lib",
+            "synchronization.lib",
         ]
         subprocess.check_call(cl_args, cwd=socketify_dir)
 
