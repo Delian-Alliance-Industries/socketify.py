@@ -14,13 +14,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             expected_lib: libsocketify_linux_amd64.so
           - os: ubuntu-24.04-arm
             expected_lib: libsocketify_linux_arm64.so
           - os: macos-latest
             expected_lib: libsocketify_darwin_arm64.so
-          - os: windows-latest
+          - os: windows-2022
             expected_lib: libsocketify_windows_amd64.dll
 
     steps:

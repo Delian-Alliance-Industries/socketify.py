@@ -27,7 +27,7 @@ jobs:
             arch: aarch64
           - os: macos-latest
             arch: arm64
-          - os: windows-latest
+          - os: windows-2022
             arch: AMD64
 
     steps:
